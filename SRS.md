@@ -33,6 +33,7 @@ BUP leave register is a replacement for the existing manual leave register which
 ●	Admin should be able to approve or reject any leave request. 
 ●	An academic calendar would be provided for better understanding. 
  
+![](https://github.com/TashfiaS/bupLeaveRegister/blob/main/wiki_images/fig1.png)
 FIG 1: Mind Map of Product Functions 
 
 ### 2.2.2. Users (Employees) 
