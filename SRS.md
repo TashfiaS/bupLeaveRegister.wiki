@@ -83,8 +83,9 @@ iv.	Tailwind CSS
 ●	Sign In Interface 
 All the employees will have to give company ID and password in order to Sign in . If the user doesn’t have an account yet, they can sign up and create their account. 
  
+![](https://github.com/TashfiaS/bupLeaveRegister/blob/main/wiki_images/fig2.png)
 FIG 2: Sign in Interface 
- 
+![](https://github.com/TashfiaS/bupLeaveRegister/blob/main/wiki_images/fig3.png) 
 FIG 3: Sign up Interface 
 ●	Academic Calendar
 An academic calendar will be provided so that the users can plan their leaves accordingly. 
@@ -94,7 +95,8 @@ An academic calendar will be provided so that the users can plan their leaves ac
 In order to apply for a leave request, user’s will have to fill up a form regarding necessary information such as their raking and position, what kind of leaves they are taking, and for how many days etc. 
 ●	Leave Status 
 As there is a hierarchy of admin panel for approving an employee’s leave request, the employees will be able to see in which step their request is and they will be notify if their request is accepted or rejected.
- 
+
+![](https://github.com/TashfiaS/bupLeaveRegister/blob/main/wiki_images/fig4.png)
 FIG 4: Home Interface 
 
 ●	All Leave Details
@@ -239,7 +241,8 @@ Appendix A: Glossary
 ●	Axios: Axios is a simple promise-based HTTP client for the browser and node.js. Axios provides a simple to use library in a small package with a very extensible interface.
 ●	Twin Macro: Twin blends the magic of Tailwind with the flexibility of css-in-js. Twin macro also helps to attach custom animation to classes through the CSS-in-JS declaration.
 Appendix B: Analysis Model
- 
+
+![](https://github.com/TashfiaS/bupLeaveRegister/blob/main/wiki_images/fig5.png) 
 FIG 5: BUP Leave Register Mind Map
 Appendix C: To Be Determined List
 •	Abhilasha Lahigude Follow Learner. (n.d.). Leave management system: Software requirements specification document... Leave Management System: Software Requirements Specification Document... Retrieved August 22, 2022, from [https://www.slideshare.net/abhilashalahigude/srsforleavemgmtfinalprint](https://www.slideshare.net/abhilashalahigude/srsforleavemgmtfinalprint%20)
