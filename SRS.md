@@ -34,6 +34,7 @@ BUP leave register is a replacement for the existing manual leave register which
 ●	An academic calendar would be provided for better understanding. 
  
 ![](https://github.com/TashfiaS/bupLeaveRegister/blob/main/wiki_images/fig1.png)
+
 FIG 1: Mind Map of Product Functions 
 
 ### 2.2.2. Users (Employees) 
@@ -84,9 +85,13 @@ iv.	Tailwind CSS
 All the employees will have to give company ID and password in order to Sign in . If the user doesn’t have an account yet, they can sign up and create their account. 
  
 ![](https://github.com/TashfiaS/bupLeaveRegister/blob/main/wiki_images/fig2.png)
+
 FIG 2: Sign in Interface 
+
 ![](https://github.com/TashfiaS/bupLeaveRegister/blob/main/wiki_images/fig3.png) 
+
 FIG 3: Sign up Interface 
+
 ●	Academic Calendar
 An academic calendar will be provided so that the users can plan their leaves accordingly. 
 
@@ -97,6 +102,7 @@ In order to apply for a leave request, user’s will have to fill up a form rega
 As there is a hierarchy of admin panel for approving an employee’s leave request, the employees will be able to see in which step their request is and they will be notify if their request is accepted or rejected.
 
 ![](https://github.com/TashfiaS/bupLeaveRegister/blob/main/wiki_images/fig4.png)
+
 FIG 4: Home Interface 
 
 ●	All Leave Details
@@ -243,6 +249,8 @@ Appendix A: Glossary
 Appendix B: Analysis Model
 
 ![](https://github.com/TashfiaS/bupLeaveRegister/blob/main/wiki_images/fig5.png) 
+
 FIG 5: BUP Leave Register Mind Map
+
 Appendix C: To Be Determined List
 •	Abhilasha Lahigude Follow Learner. (n.d.). Leave management system: Software requirements specification document... Leave Management System: Software Requirements Specification Document... Retrieved August 22, 2022, from [https://www.slideshare.net/abhilashalahigude/srsforleavemgmtfinalprint](https://www.slideshare.net/abhilashalahigude/srsforleavemgmtfinalprint%20)
