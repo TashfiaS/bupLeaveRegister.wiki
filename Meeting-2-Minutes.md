@@ -1,7 +1,11 @@
 **Date/Location:** 18-September-2022, Google Meet
+
 **Attendees:** Farhat Binte Shahid (FBS), Saeed Hossain Moheb (SHM), Tashfia Sikder (TS), Tamanna Rahman (TR)
+
 **Start Time:** 10:00 PM
+
 **End Time:** 11:45 PM
+
 **Decisions**
 
 ***
