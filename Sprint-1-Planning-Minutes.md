@@ -1,6 +1,9 @@
 **Date/Location:** 16-Sept-2022, Google Meet
+
 **Attendees:** Tashfia Sikder (TS), Tamanna Rahman  (TR), Farhat Binte Shahid (FBS), Saeed Hossain Moheb  (SHM)
+
 **Start Time:** 11:42 PM
+
 **End Time:** 12:50 AM
 
 **Decisions**
@@ -30,7 +33,7 @@ Action-1 | FBS | 18/09/2022
 Action-2 | SHM | 18/09/2022
 Action-3 | FBS | 18/09/2022
 Action-4 | TS | 24/09/2022
-Action-5 | TR,TS, FBS | 24/09/2022
+Action-5 | TR,TS, FBS, SHM| 24/09/2022
 
 
 <!--EndFragment-->
