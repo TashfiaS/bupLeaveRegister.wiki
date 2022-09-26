@@ -7,6 +7,10 @@ BUP leave register is a replacement for the existing manual leave register which
 * Admin can see all the past leave requests of the employees and how many days they have taken leaves and how many are remaining.
 * Admin should be able to approve or reject any leave request. 
 * An academic calendar would be provided for better understanding. 
+
+![](https://github.com/TashfiaS/bupLeaveRegister/blob/main/wiki_images/fig1.png)
+
+                                                 Fig 1:Mind Map of Product Functions
  
 ###  Users (Employees) 
 * Employee will have a dedicated company ID and password.
